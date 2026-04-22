@@ -49,7 +49,7 @@ Excel • Data Analysis • Dashboards
 
 ## 🌍 Portfolio
 
-👉 https://miracleejiofor.netlify.app/
+👉 [https://miracleejiofor.netlify.app/](https://miracleejioforportfolio.netlify.app/)
 
 ---
 
