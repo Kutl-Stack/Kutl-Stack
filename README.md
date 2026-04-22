@@ -1,52 +1,60 @@
-# Hi, I'm Miracle 👋
+# 👋 Hi, I'm Miracle
 
-🚀 Data Analyst | Tech Hybrid  
-📊 I turn data into insights and build real-world solutions  
+### Web Developer | Frontend | Business-Focused Solutions
 
----
-
-## 💡 About Me
-I’m a curious and driven tech enthusiast focused on solving real problems using data and technology.
-
-I enjoy:
-- Analyzing data to uncover insights  
-- Building dashboards and systems  
-- Improving business processes  
+I build websites that help businesses attract customers, improve user experience, and increase engagement.
 
 ---
 
-## 🛠️ Skills
-- SQL  
-- Excel (Dashboards & Automation)  
-- Power BI  
-- JavaScript  
-- HTML & CSS  
+## 🚀 My Work
 
----
+### 🔹 Gas Supplies Website
 
-## 📂 Featured Projects
-
-### 📊 Sales Dashboard
-Analyzed sales data to identify trends and improve decision-making.
-
-👉 [View Project](https://github.com/Kutl-Stack/YOUR-REPO)
-
----
-
-### 🌐 Gas Supplies Website
-Built a business website that improved customer engagement.
+* Built a responsive business website
+* Improved customer engagement and inquiries
+* Tech: HTML, CSS, JavaScript
 
 👉 https://gassupplies.co.za
 
 ---
 
-### 🚐 PTT Shuttles Website
-Improved booking experience and accessibility.
+### 🔹 PTT Shuttles Website
+
+* Designed a clean booking-focused website
+* Improved accessibility and user experience
+* Tech: HTML, CSS, JavaScript
 
 👉 https://pttshuttles.co.za
 
 ---
 
+## 📊 Bonus: Business Insights Dashboard
+
+I also use data to analyze trends and support business decisions.
+
+---
+
+## 🛠 Skills
+
+**Frontend:**
+HTML • CSS • JavaScript • Tailwind
+
+**Tools:**
+Git • GitHub • Responsive Design
+
+**Bonus:**
+Excel • Data Analysis • Dashboards
+
+---
+
+## 🌍 Portfolio
+
+👉 https://miracleejiofor.netlify.app/
+
+---
+
 ## 📫 Contact
-- Email: ejioformiracle11@gmail.com  
-- LinkedIn: https://linkedin.com/in/miracleejiofor
+
+* Email: [ejioformiracle11@gmail.com](mailto:ejioformiracle11@gmail.com)
+* LinkedIn: https://linkedin.com/in/miracleejiofor
+
